@@ -1,0 +1,13 @@
+.env
+venv/
+__pycache__/
+*.pyc
+*.db
+*.db-journal
+.vscode/
+.DS_Store
+Thumbs.db
+Pipfile
+Pipfile.lock
+resumes.db
+*.pdf

@@ -1,0 +1,13 @@
+.env
+.git
+.gitignore
+__pycache__
+*.pyc
+venv/
+.venv/
+*.md
+Pipfile.lock
+.idea/
+.vscode/
+*.pdf
+*.docx
